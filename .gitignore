@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+data/raw/
+*.pkl
+*.joblib
+*.pt
+*.pth
+chroma_db/
+.DS_Store
