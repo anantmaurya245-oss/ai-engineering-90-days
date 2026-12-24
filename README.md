@@ -51,6 +51,7 @@ Running in parallel with my [60-days-data-science](https://github.com/anantmaury
 | Day | Date | Topic | What I built | Link |
 |---|---|---|---|---|
 | 0 | 23 Dec 2026 | Setup | Roadmap, week folders, day-by-day plan created | [Week 1](week-01-python-data/) |
+| 1 | 24 Dec 2026 | Linear regression foundations | Studied Andrew Ng ML Specialization C1 W1 Lab 02 (Model Representation) + Lab 03 (Cost Function) notebooks shared by sir | [Notebooks](notebooks/) |
 
 ## Skills being built
 Python · NumPy · Pandas · SQL · Statistics · scikit-learn · PyTorch · Transformers · Hugging Face · LLMs · RAG · LangChain · LangGraph · FastAPI · Docker · MLOps · Git/GitHub
